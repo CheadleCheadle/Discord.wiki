@@ -27,11 +27,6 @@
 * POST MESSAGE
 * READ MESSAGE
 
-<!-- MAYBE -->
-### Friends
-* ADD FRIEND
-* DELETE FRIEND
-
 
 
 ### Redux Store Tree
