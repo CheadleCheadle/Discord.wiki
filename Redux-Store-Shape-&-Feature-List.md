@@ -1,9 +1,5 @@
 # Discord
 
-## Database Schema
-![Python-Flask-Discord](https://user-images.githubusercontent.com/108553712/230692932-9b677838-d4e1-43dd-a848-0b8985c6d9be.png)
-
-
 ## Four CRUD
 
 
